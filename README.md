@@ -19,3 +19,6 @@ This project extracts product details from an online e-commerce website using Py
 - Requests
 - BeautifulSoup
 - CSV
+## Program Output
+
+![Program Output](output.png%20(4).png)
